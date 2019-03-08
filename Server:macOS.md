@@ -9,7 +9,7 @@ To install on macOS you will likely need to install the [Homebrew](https://brew.
     brew install bash gnu-sed node jq mongodb-community@4.0
     brew services start mongodb-community@4.0
 
-## Installing MediaButler 
+## Installing MediaButler 
 
     npm i -g mediabutler-server pm2
     PLEX_URL=http://127.0.0.1:32400/ DB_URL=mongodb://127.0.0.1:27017/mediabutler pm2 start mediabutler
