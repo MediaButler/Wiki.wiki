@@ -1,9 +1,9 @@
 # Installation
 You will need:
 
-- Node.js (Tested with v9 but should work with anything >v6)
-- NPM (Tested with v5.6.0/v6.0.1 but should work with lower)
-- MongoDb (You can also use a free mongodb instance at mLab)
+- [Node.js](https://nodejs.org/) (Tested with v9 but should work with anything >v6)
+- [NPM](https://www.npmjs.com/) (Usually installed with Node.js)
+- [MongoDb](https://www.mongodb.com/)
 
 ## Linux
 
