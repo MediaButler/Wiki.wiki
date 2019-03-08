@@ -1,0 +1,5 @@
+- [Home](/MediaButler/Wiki/wiki)
+- [Installation](/MediaButler/Wiki/wiki)
+- - [Linux](/MediaButler/Wiki/wiki)
+- - [Windows](/MediaButler/Wiki/wiki)
+- - [macOS](/MediaButler/Wiki/wiki)
