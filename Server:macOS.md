@@ -18,7 +18,7 @@ You should now be able to access http://127.0.0.1:9876/ and be greeted with a "H
 
 # Starting and stopping MediaButler
 
-After the initial installation of MediaButler above, you will notice that we had to supply a PLEX_URL and DB_URL as part of the initial startup process. You should not need to set this again afterwards. You should be able to control starting and stopping of the MediaButler server with the pm2 package.
+After the initial installation of MediaButler above, you will notice that we had to supply a `PLEX_URL` and `DB_URL` as part of the initial startup process. You should not need to set this again afterwards. You should be able to control starting and stopping of the MediaButler server with the pm2 package.
 
     pm2 stop mediabutler
     pm2 restart mediabutler
@@ -26,3 +26,9 @@ After the initial installation of MediaButler above, you will notice that we had
 
 We would also recommend reading the documentation of pm2 for further support with starting and stopping
 
+# Updating
+
+Updating MediaButler is quite simple, you just run the npm installation again and tell the server to restart.
+
+    npm i -g mediabutler-server@latest
+    pm2 restart mediabutler
