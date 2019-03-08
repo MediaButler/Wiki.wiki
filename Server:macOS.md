@@ -26,7 +26,7 @@ After the initial installation of MediaButler above, you will notice that we had
 
 We would also recommend reading the documentation of pm2 for further support with starting and stopping
 
-# Updating
+# Updating
 
 Updating MediaButler is quite simple, you just run the npm installation again and tell the server to restart.
 
