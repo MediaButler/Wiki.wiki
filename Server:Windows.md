@@ -14,7 +14,8 @@ Open an Administrative Command Prompt and enter the following
     pm2-startup install
     set PLEX_URL=http://192.168.1.101:32400/
     set DB_URL=mongodb://127.0.0.1:27017/mediabutler
-    pm2 start mediabutler
+    cd %APPDATA%\npm\node_modules\mediabutler-server
+    pm2 start server.js --name "mediabutler"
 
 # Starting and stopping MediaButler
 
