@@ -10,7 +10,8 @@ Follow the Guide for Installing MongoDB [Here](https://docs.mongodb.com/manual/t
 
 Open an Administrative Command Prompt and enter the following
 
-    npm i -g mediabutler-server pm2
+    npm i -g mediabutler-server pm2 pm2-windows-startup
+    pm2-startup install
     setx PLEX_URL http://192.168.1.101:32400/
     setx DB_URL mongodb://127.0.0.1:27017/mediabutler
     pm2 start mediabutler
