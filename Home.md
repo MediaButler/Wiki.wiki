@@ -1,4 +1,8 @@
-Welcome to the MediaButler wiki!
+# MediaButler
 
+Discord: [![](https://img.shields.io/discord/379374148436230144.svg)](https://discord.gg/nH9t5sm)
 
-These sets of pages are under development and are subject to change at any stage. 
+Server: [![](https://img.shields.io/docker/pulls/mediabutler/server.svg)](https://hub.docker.com/r/mediabutler/server)
+[![](https://img.shields.io/npm/dt/mediabutler-server.svg)](https://www.npmjs.com/package/mediabutler-server)
+[![](https://img.shields.io/npm/v/mediabutler-server.svg)](https://www.npmjs.com/package/mediabutler-server)
+
