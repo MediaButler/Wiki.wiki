@@ -6,7 +6,7 @@ The preferred method of configuration for your MediaButler Server would be via t
 
 ~~The client is included with the server at the `mediabutler-cli` and `mediabutler-cli-win` packages, you can also~~ get the script from the repository and run it separately
 
-## Windows
+## Windows
 
     git clone https://github.com/MediaButler/CLI-Windows.git
     cd CLI-Windows
