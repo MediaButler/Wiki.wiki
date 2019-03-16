@@ -4,7 +4,7 @@
 - [Windows](/MediaButler/Wiki/wiki/Server:Windows)
 - [macOS](/MediaButler/Wiki/wiki/Server:macOS)
 - [Docker](https://hub.docker.com/r/mediabutler/server)
-##### [Configuration](/MediaButler/Wiki/wiki/Server:Configuration)
+#### [Configuration](/MediaButler/Wiki/wiki/Server:Configuration)
 ##### Adding Clients
 - [Command Line](/MediaButler/Wiki/wiki/Clients:CLI)
 - [Website](/MediaButler/Wiki/wiki/Clients:Web)
