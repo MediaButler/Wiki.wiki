@@ -10,7 +10,7 @@ The preferred method of configuration for your MediaButler Server would be via t
 
     git clone https://github.com/MediaButler/CLI-Windows.git
     cd CLI-Windows
-    .\mediabutler.ps1
+    powershell -ExecutionPolicy RemoteSigned -File .\mediabutler.ps1
 
 ## Linux & macOS 
 
