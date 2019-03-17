@@ -1,5 +1,5 @@
 [Home](/MediaButler/Wiki/wiki)
-#### Server Installation 
+#### [Server Installation](/MediaButler/Wiki/wiki/Server:Installation)
 - [Linux](/MediaButler/Wiki/wiki/Server:Linux)
 - [Windows](/MediaButler/Wiki/wiki/Server:Windows)
 - [macOS](/MediaButler/Wiki/wiki/Server:macOS)
