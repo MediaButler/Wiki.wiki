@@ -21,7 +21,7 @@ This completes the installation of dependancies for MediaButler
 
 You should now be able to access http://127.0.0.1:9876/ and be greeted with a "Hello World!" message. This completes the installation of MediaButler Server
 
-# Starting and stopping MediaButler
+## Starting and stopping MediaButler
 
 After the initial installation of MediaButler above, you will notice that we had to supply a `PLEX_URL` and `DB_URL` as part of the initial startup process. You should not need to set this again afterwards. You should be able to control starting and stopping of the MediaButler server with the `pm2` package.
 
@@ -31,18 +31,18 @@ After the initial installation of MediaButler above, you will notice that we had
 
 We would also recommend reading the documentation of [`pm2`](http://pm2.keymetrics.io/docs/usage/pm2-doc-single-page/) for further support with starting and stopping
 
-# Updating
+## Updating
 
 Updating MediaButler is quite simple, you just run the npm installation again and tell the server to restart.
 
     sudo npm i -g mediabutler-server@latest
     pm2 restart mediabutler
 
-# Installing as a non-root user
+## Installing as a non-root user
 
 If you already have Node.js and MongoDB installed by the server admin you may not need to go through the entire guide here. Starting and stopping the server will remain the same. 
 
-## Node.js
+### Node.js
 
 To check if you already have Node.js installed run the command `node -v` in your terminal. This should reveal the version thats currently installed. If the response is 'Command not found' then you will need to install it. If you have anything over v8.0.0 you do not need to follow the next steps.
 
@@ -61,7 +61,7 @@ Should reveal a mass of commands you could run. This validates that nvm is insta
 
 This completes the installation of Node.js and MediaButler as a non-root user.
 
-## MongoDB
+### MongoDB
 
 Installing MongoDB as a non-root user isn't too difficult however does have some caveats (eg. It will not start automatically when the system is rebooted) 
 
