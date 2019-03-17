@@ -2,7 +2,7 @@
 
 For this guide, we will assume that you have root privileges and you are running on a Debian based system. The guide assumes that you do not have any of the prerequisites (such as Node.js and MongoDB) installed. If you are using another system then most of the guide should be the same, and replace `apt install` for whatever package manager that comes with your systems. The package names should be the same if not similar. 
 
-## Installing Dependancies
+## Installing
 
     curl -sL https://deb.nodesource.com/setup_10.x | sudo -E bash -
     echo "deb [ arch=amd64 ] https://repo.mongodb.org/apt/ubuntu bionic/mongodb-org/4.0 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-4.0.list
