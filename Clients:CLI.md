@@ -4,7 +4,11 @@ The Windows and Linux CLI clients are designed to look as similar as possible so
 
 ## Obtaining
 
-Getting the cli clients is described on the [Configuration](/MediaButler/Wiki/wiki/Server:Configuration) page.
+There are two Command Line clients available, both will technically work on all popular operating systems but are designed toward a specific. 
+
+The Windows CLI uses PowerShell and is available by [clicking here](/MediaButler/CLI-Windows)
+
+The Linux/macOS CLI uses Bash and is available by [clicking here](/MediaButler/CLI-Linux)
 
 ## Features
 
