@@ -6,4 +6,4 @@ The preferred method of configuration for your MediaButler Server would be via t
 
 Using the command line clients are the recommended way to configure MediaButler Server to setup Sonarr, Radarr, their variants, and Tautulli.
 
-You can find more information on the [CLI Clients](Clients:CLI) page
+You can find more information on the [CLI Clients](https://github.com/MediaButler/Wiki/wiki/Clients:CLI) page
