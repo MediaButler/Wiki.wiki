@@ -4,18 +4,6 @@ The preferred method of configuration for your MediaButler Server would be via t
 
 # CLI Client
 
-~~The client is included with the server at the `mediabutler-cli` and `mediabutler-cli-win` packages, you can also~~ get the script from the repository and run it separately
+Using the command line clients are the recommended way to configure MediaButler Server to setup Sonarr, Radarr, their variants, and Tautulli.
 
-## Windows
-
-    git clone https://github.com/MediaButler/CLI-Windows.git
-    cd CLI-Windows
-    powershell -ExecutionPolicy RemoteSigned -File .\mediabutler.ps1
-
-## Linux & macOS 
-
-    git clone https://github.com/MediaButler/CLI-Linux.git
-    cd CLI-Linux
-    chmod +x mb-linux-cli-utility.sh
-    ./mb-linux-cli-utility.sh
-
+You can find more information on the [CLI Clients](Clients:CLI) page
