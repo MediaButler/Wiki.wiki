@@ -9,4 +9,5 @@
 - [Command Line](/MediaButler/Wiki/wiki/Clients:CLI)
 - [Website](/MediaButler/Wiki/wiki/Clients:Web)
 - [Discord](/MediaButler/Wiki/wiki/Clients:Discord)
+-- [Mapping Permissions to Roles](/MediaButler/Wiki/wiki/Clients:Discord:MapPermissions)
 
