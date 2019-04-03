@@ -8,7 +8,7 @@ Users that are able to set roles for another user, the Bot will perform that act
 
 Also due to technical reasons, you can only map 1 permission to 1 role.
 
-## Acceptable permissions.
+## Acceptable permissions.
 
 You can get the list of permissions from the server directly at http://127.0.0.1:9876/version for an up to date list, but the process will remain the same.
 
