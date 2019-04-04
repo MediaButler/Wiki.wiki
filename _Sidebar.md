@@ -5,6 +5,7 @@
 - [macOS](/MediaButler/Wiki/wiki/Server:macOS)
 - [Docker](https://hub.docker.com/r/mediabutler/server)
 #### [Configuration](/MediaButler/Wiki/wiki/Server:Configuration)
+- [Reverse Proxy](/MediaButler/Wiki/wiki/Server:Configuration:RP)
 #### Adding Clients
 - [Command Line](/MediaButler/Wiki/wiki/Clients:CLI)
 - [Website](/MediaButler/Wiki/wiki/Clients:Web)
