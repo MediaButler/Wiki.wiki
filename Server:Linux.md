@@ -6,6 +6,7 @@ For this guide, we will assume that you have root privileges and you are running
 
     curl -sL https://deb.nodesource.com/setup_10.x | sudo -E bash -
     echo "deb [ arch=amd64 ] https://repo.mongodb.org/apt/ubuntu bionic/mongodb-org/4.0 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-4.0.list
+    sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv 9DA31620334BD75D9DCB49F368818C72E52529D4
 
 This will install the the Node v10 and community edition of MongoDB repositories into apt for installation
 
