@@ -11,5 +11,3 @@
 - [Website](/MediaButler/Wiki/wiki/Clients:Web)
 - [Discord](/MediaButler/Wiki/wiki/Clients:Discord)
 - - [Mapping Permissions](/MediaButler/Wiki/wiki/Clients:Discord:MapPermissions)
-#### [Technical Documentation](/MediaButler/Wiki/wiki/API)
-- [Authentication](/MediaButler/Wiki/wiki/API:Authentication)
