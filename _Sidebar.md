@@ -15,4 +15,4 @@
 
 #### [API Documentation](/MediaButler/Wiki/wiki/API)
 - [Authentication](/MediaButler/Wiki/wiki/API:Authentication)
-- [Configuration](/MediaButler/Wiki/wiki/API:Configuration)
+- [Configuration](/MediaButler/Wiki/wiki/API:Configure)
